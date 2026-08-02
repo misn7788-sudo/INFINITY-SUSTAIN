@@ -10,12 +10,12 @@ st.set_page_config(
 
 BASE_DIR = Path(__file__).resolve().parents[1]
 
-df = pd.read_csv(BASE_DIR / "data" / "master_dataset_final.csv")
+df = pd.read_csv(BASE_DIR / "DATA" / "master_dataset_final.csv")
 
-reg_path = BASE_DIR / "outputs" / "tables" / "regression_benchmark.csv"
-cls_path = BASE_DIR / "outputs" / "tables" / "classification_benchmark.csv"
-fi_path = BASE_DIR / "outputs" / "tables" / "feature_importance.csv"
-perm_path = BASE_DIR / "outputs" / "tables" / "permutation_importance.csv"
+reg_path = BASE_DIR / "OUTPUTS" / "TABLES" / "regression_benchmark.csv"
+cls_path = BASE_DIR / "OUTPUTS" / "TABLES" / "classification_benchmark.csv"
+fi_path = BASE_DIR / "OUTPUTS" / "TABLES" / "feature_importance.csv"
+perm_path = BASE_DIR / "OUTPUTS" / "TABLES" / "permutation_importance.csv"
 
 
 def risk_level(vol):
