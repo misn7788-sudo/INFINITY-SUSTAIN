@@ -40,3 +40,7 @@ OLD_VERSIONS/
 
 # Local prompt records
 PROMPT_LOG/
+NOTEBOOKS/
+DATA/raw_market_data.csv
+DATA/engineered_market_data.csv
+DATA/master_dataset.csv
